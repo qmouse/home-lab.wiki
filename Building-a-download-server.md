@@ -5,8 +5,8 @@ To build a bittorrent download server with Surfshark VPN using docker container
 # Objectives:
 
 * To experiment using [RancherOS](https://www.rancher.com/) as the host OS for docker container
-* To build a bittorrent docker container
 * To deploy a VPN container using [Gluetun VPN client](https://github.com/qdm12/gluetun)
+* To build a bittorrent docker container
 
 # Build a RancherOS VM
 
@@ -48,6 +48,14 @@ $ sudo mkdir -p /opt/rancher/bin
 $ echo "sudo system-docker start busydash" | sudo tee -a /opt/rancher/bin/start.sh
 $ sudo chmod 755 /opt/rancher/bin/start.sh`
 ```
+# Deploy a VPN container
+
+[Gluetun VPN client](https://github.com/qdm12/gluetun) is a lightweight swiss-knife-like VPN client to multiple VPN service providers. It is based on Apline and supports both OpenVPN and Wireguard. 
+I use this VPN client to connect to my [Surfshark](https://surfshark.com/) VPN for any download.
+
+
+
+
 
 # Build the utorrent container
 
